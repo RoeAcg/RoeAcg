@@ -1,0 +1,29 @@
+# Hi, I'm Roe 👋
+
+嵌入式系统与芯片应用测试工程师，专注 **MCU 固件开发、硬件/芯片级验证测试、自动化测试工具链与系统故障排查**。
+
+---
+
+### 🌐 个人数字花园（持续更新）
+
+👉 **[访问个人知识库：roeacg.github.io/personal-site](https://roeacg.github.io/personal-site/)**
+
+基于本地 Obsidian + Quartz v4 构建，以 Markdown 单源驱动，长期沉淀：
+- **工作与测试**：MCU 故障排查手册、GPIO/模拟/电源/时钟专项测试方法论、实验室仪器自动化心得
+- **思想与方法**：工程项目执行 Checklist、复盘框架与排查思维模型
+- **学习记录**：模拟电子基础、嵌入式底层原理与效率工具折腾笔记
+
+---
+
+### 🛠️ 常用技术栈
+
+- **嵌入式与底层**：C / ARM Cortex-M / 8051 / HAL & LL 驱动开发 / Keil MDK / UART・SPI・I²C・USB PD
+- **自动化测试与工具**：Python (PyVISA / SCPI / 数据分析) / C# (WinForms 仪器上位机) / Git / GitHub Actions
+- **硬件验证**：示波器与逻辑分析仪调试 / 电源与电子负载联调 / ESD 与系统级失效排查
+
+---
+
+### 📌 精选公开项目
+
+- **[personal-site](https://github.com/RoeAcg/personal-site)**：个人数字花园与工程测试知识库源码（Quartz v4 + GitHub Actions 自动部署）
+- **[Video-Detection-System](https://github.com/RoeAcg/Video-Detection-System)**：基于深度学习与微服务架构的视频图像伪造检测平台
