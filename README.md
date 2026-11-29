@@ -26,4 +26,6 @@
 ### 📌 精选公开项目
 
 - **[personal-site](https://github.com/RoeAcg/personal-site)**：个人数字花园与工程测试知识库源码（Quartz v4 + GitHub Actions 自动部署）
+- **[pyvisa-serial-autotest-template](https://github.com/RoeAcg/pyvisa-serial-autotest-template)**：带软限压/自动下电保护与 CRC16 帧状态机的 PyVISA + 串口自动化测试 Python 底座
+- **[workspace-change-scanner](https://github.com/RoeAcg/workspace-change-scanner)**：零依赖 Python 工作区文档与代码增量变更扫描工具（周报/复盘助手）
 - **[Video-Detection-System](https://github.com/RoeAcg/Video-Detection-System)**：基于深度学习与微服务架构的视频图像伪造检测平台
