@@ -32,14 +32,14 @@
 
 ---
 
-### 📈 近期贡献流水图
-
-<!-- 贪吃蛇吃绿格子动画（自动适配深浅主题，每日自动刷新） -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RoeAcg/RoeAcg/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RoeAcg/RoeAcg/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/RoeAcg/RoeAcg/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/RoeAcg/RoeAcg/output/github-contribution-grid-snake.svg" />
 </picture>
 
-<!-- 近 30 天提交趋势发光面积流水图 -->
-[![Roe's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=RoeAcg&theme=tokyo-night&area=true&hide_border=true)](https://github.com/RoeAcg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RoeAcg/RoeAcg/output/profile-3d-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RoeAcg/RoeAcg/output/profile-3d-light.svg" />
+  <img alt="3D contribution graph" src="https://raw.githubusercontent.com/RoeAcg/RoeAcg/output/profile-3d-dark.svg" />
+</picture>

@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate Contribution Graphs
 
 on:
   schedule:
@@ -25,7 +25,18 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Push snake SVG to output branch
+      - name: Generate 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@0.8.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Copy 3D graphs to dist
+        run: |
+          cp profile-3d-contrib/profile-night-rainbow.svg dist/profile-3d-dark.svg
+          cp profile-3d-contrib/profile-green-animate.svg dist/profile-3d-light.svg
+
+      - name: Push generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
