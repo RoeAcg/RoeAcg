@@ -9,9 +9,9 @@
 👉 **[访问个人知识库：roeacg.github.io/personal-site](https://roeacg.github.io/personal-site/)**
 
 基于本地 Obsidian + Quartz v4 构建，以 Markdown 单源驱动，长期沉淀：
-- **工作与测试**：MCU 故障排查手册、GPIO/模拟/电源/时钟专项测试方法论、实验室仪器自动化心得
+- **工作与测试**：MCU 故障排查手册、硅前 FPGA 原型验证、GPIO/ADC/BOD/EEPROM/HRC/OPA 专项测试、USB PD 与 E-Marker 协议验证
 - **思想与方法**：工程项目执行 Checklist、复盘框架与排查思维模型
-- **学习记录**：模拟电子基础、嵌入式底层原理与效率工具折腾笔记
+- **学习记录**：模拟电子基础、AI Agent 办公自动化与多设备 Token 监控折腾笔记
 
 ---
 
@@ -29,3 +29,17 @@
 - **[pyvisa-serial-autotest-template](https://github.com/RoeAcg/pyvisa-serial-autotest-template)**：带软限压/自动下电保护与 CRC16 帧状态机的 PyVISA + 串口自动化测试 Python 底座
 - **[workspace-change-scanner](https://github.com/RoeAcg/workspace-change-scanner)**：零依赖 Python 工作区文档与代码增量变更扫描工具（周报/复盘助手）
 - **[Video-Detection-System](https://github.com/RoeAcg/Video-Detection-System)**：基于深度学习与微服务架构的视频图像伪造检测平台
+
+---
+
+### 📈 近期贡献流水图
+
+<!-- 贪吃蛇吃绿格子动画（自动适配深浅主题，每日自动刷新） -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RoeAcg/RoeAcg/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RoeAcg/RoeAcg/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/RoeAcg/RoeAcg/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<!-- 近 30 天提交趋势发光面积流水图 -->
+[![Roe's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=RoeAcg&theme=tokyo-night&area=true&hide_border=true)](https://github.com/RoeAcg)
